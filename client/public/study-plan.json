@@ -1,0 +1,2089 @@
+{
+  "roadmap": {
+    "title": "ML Engineer Roadmap - Zero to Senior",
+    "duration_months": 30,
+    "hours_per_day": 6,
+    "total_hours": 3780,
+    "phases": [
+      {
+        "phase": 0,
+        "name": "Fundamentos de Programação",
+        "duration_months": 3,
+        "total_hours": 378,
+        "weeks": [
+          {
+            "week": "1-4",
+            "title": "Python Básico ao Intermediário",
+            "items": [
+              {
+                "id": "P0-001",
+                "type": "course",
+                "title": "Scientific Computing with Python",
+                "provider": "freeCodeCamp",
+                "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+                "estimated_hours": 300,
+                "required": true
+              },
+              {
+                "id": "P0-002",
+                "type": "reading",
+                "title": "Python Basics Learning Path",
+                "provider": "Real Python",
+                "url": "https://realpython.com/learning-paths/python3-introduction/",
+                "estimated_hours": 20,
+                "required": false
+              },
+              {
+                "id": "P0-003",
+                "type": "video",
+                "title": "Python Tutorials - Basics, OOP, Modules",
+                "provider": "Corey Schafer (YouTube)",
+                "url": "https://www.youtube.com/c/Coreyms",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P0-004",
+                "type": "learning",
+                "title": "Tipos de dados e estruturas (list, dict, set, tuple)",
+                "category": "fundamentals",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P0-005",
+                "type": "learning",
+                "title": "Control flow (if, for, while, comprehensions)",
+                "category": "fundamentals",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P0-006",
+                "type": "learning",
+                "title": "Functions (args, kwargs, decorators básicos)",
+                "category": "fundamentals",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P0-007",
+                "type": "learning",
+                "title": "Classes e OOP (herança, polimorfismo, encapsulation)",
+                "category": "fundamentals",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P0-008",
+                "type": "learning",
+                "title": "File I/O, context managers",
+                "category": "fundamentals",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-009",
+                "type": "learning",
+                "title": "Exception handling",
+                "category": "fundamentals",
+                "estimated_hours": 5
+              },
+              {
+                "id": "P0-010",
+                "type": "learning",
+                "title": "Modules, packages e virtual environments",
+                "category": "fundamentals",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P0-011",
+                "type": "project",
+                "title": "Task Manager CLI",
+                "description": "Sistema de gerenciamento de tarefas via terminal com CRUD, salvar em JSON/CSV, filtros",
+                "tech_stack": ["Python", "argparse", "json", "csv"],
+                "estimated_hours": 40,
+                "required": true,
+                "deliverables": [
+                  "GitHub repository",
+                  "README detalhado",
+                  "Testes unitários básicos"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "5-6",
+            "title": "Git & GitHub",
+            "items": [
+              {
+                "id": "P0-012",
+                "type": "video",
+                "title": "Git & GitHub for Beginners",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+                "estimated_hours": 1,
+                "required": true
+              },
+              {
+                "id": "P0-013",
+                "type": "reading",
+                "title": "Pro Git Book",
+                "provider": "Git Documentation",
+                "url": "https://git-scm.com/book/en/v2",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P0-014",
+                "type": "course",
+                "title": "GitHub Skills (interactive)",
+                "provider": "GitHub",
+                "url": "https://skills.github.com/",
+                "estimated_hours": 8,
+                "required": true
+              },
+              {
+                "id": "P0-015",
+                "type": "learning",
+                "title": "git init, clone, add, commit, push, pull",
+                "category": "git_basics",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-016",
+                "type": "learning",
+                "title": "Branching e merging",
+                "category": "git_basics",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-017",
+                "type": "learning",
+                "title": "Pull requests e code review",
+                "category": "git_basics",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-018",
+                "type": "learning",
+                "title": ".gitignore e GitHub Actions básico (CI)",
+                "category": "git_basics",
+                "estimated_hours": 5
+              },
+              {
+                "id": "P0-019",
+                "type": "learning",
+                "title": "Markdown para READMEs",
+                "category": "git_basics",
+                "estimated_hours": 2
+              },
+              {
+                "id": "P0-020",
+                "type": "project",
+                "title": "Open Source Contribution",
+                "description": "Contribuir para projeto Python open-source (fork, branch, PR, code review)",
+                "tech_stack": ["Git", "GitHub"],
+                "estimated_hours": 20,
+                "required": true,
+                "deliverables": [
+                  "Pull request merged ou review recebido",
+                  "Documentação do processo"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "7-8",
+            "title": "Linux & Terminal",
+            "items": [
+              {
+                "id": "P0-021",
+                "type": "course",
+                "title": "Linux Command Line Basics",
+                "provider": "Udacity",
+                "url": "https://www.udacity.com/course/linux-command-line-basics--ud595",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P0-022",
+                "type": "reading",
+                "title": "Linux Journey",
+                "provider": "Linux Journey",
+                "url": "https://linuxjourney.com/",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P0-023",
+                "type": "video",
+                "title": "Bash Scripting Tutorial",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/results?search_query=bash+scripting+freecodecamp",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P0-024",
+                "type": "learning",
+                "title": "Navegação (cd, ls, pwd, find, grep)",
+                "category": "linux_basics",
+                "estimated_hours": 3
+              },
+              {
+                "id": "P0-025",
+                "type": "learning",
+                "title": "Manipulação de arquivos (cp, mv, rm, cat, less)",
+                "category": "linux_basics",
+                "estimated_hours": 3
+              },
+              {
+                "id": "P0-026",
+                "type": "learning",
+                "title": "Permissions (chmod, chown)",
+                "category": "linux_basics",
+                "estimated_hours": 2
+              },
+              {
+                "id": "P0-027",
+                "type": "learning",
+                "title": "Processes (ps, top, kill)",
+                "category": "linux_basics",
+                "estimated_hours": 2
+              },
+              {
+                "id": "P0-028",
+                "type": "learning",
+                "title": "SSH básico",
+                "category": "linux_basics",
+                "estimated_hours": 2
+              },
+              {
+                "id": "P0-029",
+                "type": "learning",
+                "title": "Bash scripting (variables, loops, conditionals)",
+                "category": "linux_basics",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-030",
+                "type": "learning",
+                "title": "Cron jobs, pipe e redirection",
+                "category": "linux_basics",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-031",
+                "type": "project",
+                "title": "System Monitor & Auto Backup",
+                "description": "Script que monitora sistema (CPU, memória, disco), envia alertas e faz backups automáticos",
+                "tech_stack": ["Bash", "Python", "Cron"],
+                "estimated_hours": 30,
+                "required": true,
+                "deliverables": [
+                  "Scripts funcionais",
+                  "Cronjob configurado",
+                  "Documentação de setup"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "9-12",
+            "title": "Python Avançado",
+            "items": [
+              {
+                "id": "P0-032",
+                "type": "reading",
+                "title": "Intermediate Python Learning Path",
+                "provider": "Real Python",
+                "url": "https://realpython.com/learning-paths/intermediate-python/",
+                "estimated_hours": 25,
+                "required": true
+              },
+              {
+                "id": "P0-033",
+                "type": "reading",
+                "title": "Python Concurrency",
+                "provider": "Real Python",
+                "url": "https://realpython.com/",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P0-034",
+                "type": "learning",
+                "title": "Decorators avançados (@property, @staticmethod)",
+                "category": "advanced_python",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-035",
+                "type": "learning",
+                "title": "Generators e iterators",
+                "category": "advanced_python",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-036",
+                "type": "learning",
+                "title": "Context managers (with statement)",
+                "category": "advanced_python",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-037",
+                "type": "learning",
+                "title": "Type hints (typing module)",
+                "category": "advanced_python",
+                "estimated_hours": 5
+              },
+              {
+                "id": "P0-038",
+                "type": "learning",
+                "title": "Async/await (asyncio básico)",
+                "category": "advanced_python",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P0-039",
+                "type": "learning",
+                "title": "Logging (logging module)",
+                "category": "advanced_python",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-040",
+                "type": "learning",
+                "title": "Testing (pytest)",
+                "category": "advanced_python",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P0-041",
+                "type": "learning",
+                "title": "Profiling (cProfile, line_profiler)",
+                "category": "advanced_python",
+                "estimated_hours": 4
+              },
+              {
+                "id": "P0-042",
+                "type": "learning",
+                "title": "Design patterns básicos",
+                "category": "advanced_python",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P0-043",
+                "type": "project",
+                "title": "Web Scraper & API",
+                "description": "Scraper de notícias + API REST com FastAPI, SQLite, testes automatizados, type hints",
+                "tech_stack": ["Python", "BeautifulSoup", "FastAPI", "SQLite", "pytest"],
+                "estimated_hours": 50,
+                "required": true,
+                "deliverables": [
+                  "API REST funcional",
+                  "Testes automatizados (coverage >80%)",
+                  "Documentação auto-gerada",
+                  "Type hints completo"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 1,
+        "name": "Python & Engenharia de Dados",
+        "duration_months": 3,
+        "total_hours": 378,
+        "weeks": [
+          {
+            "week": "13-16",
+            "title": "NumPy & Pandas",
+            "items": [
+              {
+                "id": "P1-001",
+                "type": "video",
+                "title": "NumPy Tutorial",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/watch?v=QUT1VHiLmmI",
+                "estimated_hours": 1,
+                "required": true
+              },
+              {
+                "id": "P1-002",
+                "type": "video",
+                "title": "Pandas Tutorial",
+                "provider": "Corey Schafer (YouTube)",
+                "url": "https://www.youtube.com/playlist?list=PL-osiE80TeTsWmV9i9c58mdDCSskIFdDS",
+                "estimated_hours": 6,
+                "required": true
+              },
+              {
+                "id": "P1-003",
+                "type": "course",
+                "title": "Data Analysis with Python",
+                "provider": "freeCodeCamp",
+                "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P1-004",
+                "type": "course",
+                "title": "Pandas Course",
+                "provider": "Kaggle",
+                "url": "https://www.kaggle.com/learn/pandas",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P1-005",
+                "type": "learning",
+                "title": "NumPy: Arrays, indexing, slicing, broadcasting",
+                "category": "numpy",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-006",
+                "type": "learning",
+                "title": "NumPy: Operações vetorizadas, linear algebra",
+                "category": "numpy",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P1-007",
+                "type": "learning",
+                "title": "Pandas: DataFrames, Series, Indexing (loc, iloc)",
+                "category": "pandas",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P1-008",
+                "type": "learning",
+                "title": "Pandas: Data cleaning (missing values, duplicates)",
+                "category": "pandas",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-009",
+                "type": "learning",
+                "title": "Pandas: Groupby, aggregations, pivot tables",
+                "category": "pandas",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P1-010",
+                "type": "learning",
+                "title": "Pandas: Merge, join, concatenate",
+                "category": "pandas",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-011",
+                "type": "learning",
+                "title": "Pandas: Time series basics, vectorização",
+                "category": "pandas",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-012",
+                "type": "project",
+                "title": "Brazilian Economics Dashboard",
+                "description": "Análise exploratória de dados econômicos BR (IBGE/Banco Central), dashboard interativo com Streamlit",
+                "tech_stack": ["Pandas", "NumPy", "Plotly", "Streamlit"],
+                "estimated_hours": 60,
+                "required": true,
+                "deliverables": [
+                  "Dashboard web funcional",
+                  "EDA completo",
+                  "Visualizações interativas",
+                  "Report automático em PDF"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "17-20",
+            "title": "SQL & Databases",
+            "items": [
+              {
+                "id": "P1-013",
+                "type": "course",
+                "title": "SQL Tutorial",
+                "provider": "Mode Analytics",
+                "url": "https://mode.com/sql-tutorial/",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P1-014",
+                "type": "course",
+                "title": "Intro to SQL",
+                "provider": "Kaggle",
+                "url": "https://www.kaggle.com/learn/intro-to-sql",
+                "estimated_hours": 5,
+                "required": true
+              },
+              {
+                "id": "P1-015",
+                "type": "reading",
+                "title": "PostgreSQL Tutorial",
+                "provider": "PostgreSQL Tutorial",
+                "url": "https://www.postgresqltutorial.com/",
+                "estimated_hours": 20,
+                "required": true
+              },
+              {
+                "id": "P1-016",
+                "type": "video",
+                "title": "Database Design",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/results?search_query=database+design+freecodecamp",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P1-017",
+                "type": "learning",
+                "title": "SQL Básico: SELECT, WHERE, ORDER BY, LIMIT, Aggregations",
+                "category": "sql",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-018",
+                "type": "learning",
+                "title": "SQL: JOINs (INNER, LEFT, RIGHT, FULL)",
+                "category": "sql",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-019",
+                "type": "learning",
+                "title": "SQL: Subqueries, CTEs, Window functions",
+                "category": "sql",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P1-020",
+                "type": "learning",
+                "title": "Database Design: Normalização, Primary/Foreign keys, Indexes",
+                "category": "database",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P1-021",
+                "type": "learning",
+                "title": "Python Integration: SQLAlchemy, psycopg2",
+                "category": "database",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P1-022",
+                "type": "project",
+                "title": "E-commerce Analytics Platform",
+                "description": "Sistema de análise para e-commerce com PostgreSQL, ETL pipeline, métricas de negócio (CLV, cohort, RFM)",
+                "tech_stack": ["PostgreSQL", "SQLAlchemy", "Pandas", "Plotly"],
+                "estimated_hours": 70,
+                "required": true,
+                "deliverables": [
+                  "Database design completo",
+                  "Synthetic data generation",
+                  "SQL queries complexas",
+                  "Dashboard com métricas"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "21-24",
+            "title": "Data Pipeline & Cloud Intro",
+            "items": [
+              {
+                "id": "P1-023",
+                "type": "video",
+                "title": "Apache Airflow Tutorial",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/results?search_query=apache+airflow+freecodecamp",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P1-024",
+                "type": "reading",
+                "title": "AWS Free Tier Basics",
+                "provider": "AWS",
+                "url": "https://aws.amazon.com/free/",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P1-025",
+                "type": "video",
+                "title": "Docker Tutorial",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P1-026",
+                "type": "course",
+                "title": "Intro to Cloud Computing",
+                "provider": "Coursera (audit)",
+                "url": "https://www.coursera.org/",
+                "estimated_hours": 10,
+                "required": false
+              },
+              {
+                "id": "P1-027",
+                "type": "learning",
+                "title": "Airflow: DAGs, Operators, Sensors, Scheduling",
+                "category": "airflow",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P1-028",
+                "type": "learning",
+                "title": "Docker: Dockerfile, Images, Containers, Compose",
+                "category": "docker",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P1-029",
+                "type": "learning",
+                "title": "AWS Basics: S3, EC2, RDS, IAM",
+                "category": "cloud",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P1-030",
+                "type": "project",
+                "title": "Automated Data Pipeline",
+                "description": "Pipeline ETL completo com Airflow, Docker, AWS (APIs → Transform → PostgreSQL RDS)",
+                "tech_stack": ["Airflow", "Docker", "AWS", "PostgreSQL", "Python"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "Pipeline orquestrado com Airflow",
+                  "Containerizado com Docker",
+                  "Deploy na AWS",
+                  "Monitoring e alertas",
+                  "Data quality checks"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 2,
+        "name": "Matemática & Estatística",
+        "duration_months": 2,
+        "total_hours": 252,
+        "weeks": [
+          {
+            "week": "25-28",
+            "title": "Linear Algebra & Calculus",
+            "items": [
+              {
+                "id": "P2-001",
+                "type": "video",
+                "title": "Essence of Linear Algebra",
+                "provider": "3Blue1Brown (YouTube)",
+                "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P2-002",
+                "type": "course",
+                "title": "Linear Algebra",
+                "provider": "Khan Academy",
+                "url": "https://www.khanacademy.org/math/linear-algebra",
+                "estimated_hours": 30,
+                "required": true
+              },
+              {
+                "id": "P2-003",
+                "type": "video",
+                "title": "Essence of Calculus",
+                "provider": "3Blue1Brown (YouTube)",
+                "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P2-004",
+                "type": "course",
+                "title": "Single Variable Calculus",
+                "provider": "MIT OpenCourseWare",
+                "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+                "estimated_hours": 40,
+                "required": true
+              },
+              {
+                "id": "P2-005",
+                "type": "learning",
+                "title": "Vetores e operações, dot product, cross product",
+                "category": "linear_algebra",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P2-006",
+                "type": "learning",
+                "title": "Matrizes, determinantes, eigenvalues/eigenvectors",
+                "category": "linear_algebra",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P2-007",
+                "type": "learning",
+                "title": "Matrix decompositions (SVD), linear transformations",
+                "category": "linear_algebra",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P2-008",
+                "type": "learning",
+                "title": "Derivatives, partial derivatives, chain rule",
+                "category": "calculus",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P2-009",
+                "type": "learning",
+                "title": "Gradient, optimization (finding minima/maxima)",
+                "category": "calculus",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P2-010",
+                "type": "project",
+                "title": "Linear Algebra Visualizer",
+                "description": "Ferramenta interativa para visualizar transformações lineares, eigenvalues, PCA",
+                "tech_stack": ["Python", "NumPy", "Plotly", "Streamlit"],
+                "estimated_hours": 40,
+                "required": true,
+                "deliverables": [
+                  "Web app interativa",
+                  "Visualizações de conceitos-chave",
+                  "PCA step-by-step visual"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "29-32",
+            "title": "Probability & Statistics",
+            "items": [
+              {
+                "id": "P2-011",
+                "type": "course",
+                "title": "Statistics & Probability",
+                "provider": "Khan Academy",
+                "url": "https://www.khanacademy.org/math/statistics-probability",
+                "estimated_hours": 40,
+                "required": true
+              },
+              {
+                "id": "P2-012",
+                "type": "video",
+                "title": "StatQuest with Josh Starmer",
+                "provider": "StatQuest (YouTube)",
+                "url": "https://www.youtube.com/c/joshstarmer",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P2-013",
+                "type": "course",
+                "title": "Intro to Statistics",
+                "provider": "Udacity",
+                "url": "https://www.udacity.com/",
+                "estimated_hours": 15,
+                "required": false
+              },
+              {
+                "id": "P2-014",
+                "type": "reading",
+                "title": "Think Stats",
+                "provider": "Green Tea Press",
+                "url": "https://greenteapress.com/thinkstats2/html/index.html",
+                "estimated_hours": 20,
+                "required": true
+              },
+              {
+                "id": "P2-015",
+                "type": "learning",
+                "title": "Probability basics, conditional probability, Bayes theorem",
+                "category": "probability",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P2-016",
+                "type": "learning",
+                "title": "Distributions (Normal, Binomial, Poisson, Exponential)",
+                "category": "probability",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P2-017",
+                "type": "learning",
+                "title": "Expected value, variance, Central Limit Theorem",
+                "category": "probability",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P2-018",
+                "type": "learning",
+                "title": "Descriptive statistics, hypothesis testing",
+                "category": "statistics",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P2-019",
+                "type": "learning",
+                "title": "P-values, confidence intervals, correlation vs causation",
+                "category": "statistics",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P2-020",
+                "type": "learning",
+                "title": "A/B testing, regression basics, bias-variance tradeoff",
+                "category": "statistics",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P2-021",
+                "type": "project",
+                "title": "A/B Testing Framework",
+                "description": "Biblioteca Python para experimentos A/B com statistical power, Bayesian testing, visualizações",
+                "tech_stack": ["Python", "NumPy", "SciPy", "Matplotlib"],
+                "estimated_hours": 50,
+                "required": true,
+                "deliverables": [
+                  "Biblioteca Python funcional",
+                  "Statistical tests implementados",
+                  "Report generator",
+                  "Publicar como package PyPI"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 3,
+        "name": "Machine Learning Clássico",
+        "duration_months": 4,
+        "total_hours": 504,
+        "weeks": [
+          {
+            "week": "33-40",
+            "title": "ML Fundamentals",
+            "items": [
+              {
+                "id": "P3-001",
+                "type": "course",
+                "title": "Machine Learning",
+                "provider": "Andrew Ng (Coursera)",
+                "url": "https://www.coursera.org/learn/machine-learning",
+                "estimated_hours": 60,
+                "required": true
+              },
+              {
+                "id": "P3-002",
+                "type": "course",
+                "title": "Intro to Machine Learning",
+                "provider": "Kaggle",
+                "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P3-003",
+                "type": "course",
+                "title": "Intermediate Machine Learning",
+                "provider": "Kaggle",
+                "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P3-004",
+                "type": "video",
+                "title": "Machine Learning Playlist",
+                "provider": "StatQuest (YouTube)",
+                "url": "https://www.youtube.com/c/joshstarmer",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P3-005",
+                "type": "course",
+                "title": "Google ML Crash Course",
+                "provider": "Google",
+                "url": "https://developers.google.com/machine-learning/crash-course",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P3-006",
+                "type": "learning",
+                "title": "Supervised Learning: Linear/Logistic Regression",
+                "category": "ml_algorithms",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P3-007",
+                "type": "learning",
+                "title": "Decision Trees, Random Forests, Gradient Boosting",
+                "category": "ml_algorithms",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P3-008",
+                "type": "learning",
+                "title": "SVM, KNN, Naive Bayes",
+                "category": "ml_algorithms",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P3-009",
+                "type": "learning",
+                "title": "Unsupervised Learning: K-Means, PCA, t-SNE",
+                "category": "ml_algorithms",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P3-010",
+                "type": "learning",
+                "title": "Train/validation/test split, cross-validation",
+                "category": "ml_concepts",
+                "estimated_hours": 6
+              },
+              {
+                "id": "P3-011",
+                "type": "learning",
+                "title": "Overfitting, underfitting, regularization (L1, L2)",
+                "category": "ml_concepts",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P3-012",
+                "type": "learning",
+                "title": "Feature engineering, selection, hyperparameter tuning",
+                "category": "ml_concepts",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P3-013",
+                "type": "learning",
+                "title": "Evaluation metrics: accuracy, precision, recall, F1, ROC-AUC",
+                "category": "ml_concepts",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P3-014",
+                "type": "project",
+                "title": "House Price Predictor",
+                "description": "Modelo de regressão para preço de imóveis com feature engineering, ensemble methods, web app",
+                "tech_stack": ["Scikit-learn", "XGBoost", "Pandas", "SHAP", "Streamlit"],
+                "estimated_hours": 70,
+                "required": true,
+                "deliverables": [
+                  "EDA completo",
+                  "Multiple models comparison",
+                  "Model interpretation (SHAP)",
+                  "Web app deployment",
+                  "Kaggle submission (top 30%)"
+                ]
+              },
+              {
+                "id": "P3-015",
+                "type": "project",
+                "title": "Credit Card Fraud Detection",
+                "description": "Classificação com dados desbalanceados, handle imbalance, real-time scoring API",
+                "tech_stack": ["Scikit-learn", "Imbalanced-learn", "FastAPI"],
+                "estimated_hours": 70,
+                "required": true,
+                "deliverables": [
+                  "Handle extreme imbalance",
+                  "Ensemble methods",
+                  "API REST para scoring",
+                  "Foco em Precision-Recall"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "41-48",
+            "title": "Kaggle Competitions & Practice",
+            "items": [
+              {
+                "id": "P3-016",
+                "type": "course",
+                "title": "Feature Engineering",
+                "provider": "Kaggle",
+                "url": "https://www.kaggle.com/learn/feature-engineering",
+                "estimated_hours": 5,
+                "required": true
+              },
+              {
+                "id": "P3-017",
+                "type": "video",
+                "title": "Kaggle Competitions Master",
+                "provider": "YouTube",
+                "url": "https://www.youtube.com/results?search_query=winning+kaggle+competitions",
+                "estimated_hours": 10,
+                "required": false
+              },
+              {
+                "id": "P3-018",
+                "type": "reading",
+                "title": "Winning Kaggle Competitions - Free tutorials",
+                "provider": "Various",
+                "url": "https://www.kaggle.com/",
+                "estimated_hours": 15,
+                "required": false
+              },
+              {
+                "id": "P3-019",
+                "type": "project",
+                "title": "Kaggle Competition - Tabular Data",
+                "description": "Competição real tabular (Titanic, House Prices, Tabular Playground), objetivo: top 10%",
+                "tech_stack": ["Scikit-learn", "XGBoost", "LightGBM", "AutoGluon"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "EDA profundo",
+                  "Feature engineering extensivo",
+                  "Ensemble de múltiplos modelos",
+                  "Notebook público",
+                  "Top 10% leaderboard"
+                ]
+              },
+              {
+                "id": "P3-020",
+                "type": "project",
+                "title": "Kaggle Competition - Time Series",
+                "description": "Forecasting competition (Store Sales, M5), ARIMA, Prophet, ML approaches",
+                "tech_stack": ["Statsmodels", "Prophet", "Scikit-learn"],
+                "estimated_hours": 90,
+                "required": true,
+                "deliverables": [
+                  "Time series analysis completo",
+                  "Multiple approaches",
+                  "Ensemble forecasting",
+                  "Documentação do processo"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 4,
+        "name": "Deep Learning & PyTorch",
+        "duration_months": 4,
+        "total_hours": 504,
+        "weeks": [
+          {
+            "week": "49-56",
+            "title": "Deep Learning Fundamentals",
+            "items": [
+              {
+                "id": "P4-001",
+                "type": "course",
+                "title": "Practical Deep Learning for Coders (Part 1)",
+                "provider": "Fast.ai",
+                "url": "https://course.fast.ai/",
+                "estimated_hours": 70,
+                "required": true
+              },
+              {
+                "id": "P4-002",
+                "type": "course",
+                "title": "Deep Learning Specialization",
+                "provider": "Andrew Ng (Coursera)",
+                "url": "https://www.coursera.org/specializations/deep-learning",
+                "estimated_hours": 100,
+                "required": true
+              },
+              {
+                "id": "P4-003",
+                "type": "reading",
+                "title": "PyTorch Tutorial - Official",
+                "provider": "PyTorch",
+                "url": "https://pytorch.org/tutorials/",
+                "estimated_hours": 30,
+                "required": true
+              },
+              {
+                "id": "P4-004",
+                "type": "video",
+                "title": "PyTorch for Deep Learning",
+                "provider": "freeCodeCamp (YouTube)",
+                "url": "https://www.youtube.com/watch?v=V_xro1bcAuA",
+                "estimated_hours": 25,
+                "required": true
+              },
+              {
+                "id": "P4-005",
+                "type": "video",
+                "title": "Neural Networks",
+                "provider": "3Blue1Brown (YouTube)",
+                "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+                "estimated_hours": 4,
+                "required": true
+              },
+              {
+                "id": "P4-006",
+                "type": "learning",
+                "title": "Neural Network Basics: Perceptron, MLP, activation functions",
+                "category": "deep_learning",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P4-007",
+                "type": "learning",
+                "title": "Forward/Backpropagation, gradient descent variants",
+                "category": "deep_learning",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P4-008",
+                "type": "learning",
+                "title": "Loss functions, batch normalization, dropout",
+                "category": "deep_learning",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P4-009",
+                "type": "learning",
+                "title": "PyTorch: Tensors, Autograd, nn.Module, DataLoader",
+                "category": "pytorch",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P4-010",
+                "type": "learning",
+                "title": "CNNs: Conv layers, pooling, ResNet, EfficientNet",
+                "category": "architectures",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P4-011",
+                "type": "learning",
+                "title": "RNNs: LSTM, GRU, Seq2Seq basics",
+                "category": "architectures",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P4-012",
+                "type": "project",
+                "title": "Image Classifier - Brazilian Wildlife",
+                "description": "CNN para classificar fauna brasileira com transfer learning, data augmentation, Grad-CAM",
+                "tech_stack": ["PyTorch", "torchvision", "Albumentations", "Gradio"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "Dataset próprio (scraping/iNaturalist)",
+                  "Transfer learning (ResNet/EfficientNet)",
+                  "Grad-CAM visualizations",
+                  "Deploy HuggingFace Spaces",
+                  "Mobile optimization (ONNX)"
+                ]
+              },
+              {
+                "id": "P4-013",
+                "type": "project",
+                "title": "Music Genre Classifier",
+                "description": "Audio classification com spectrograms, CNN para audio, transfer learning",
+                "tech_stack": ["PyTorch", "Librosa", "Torchaudio"],
+                "estimated_hours": 70,
+                "required": true,
+                "deliverables": [
+                  "Dataset GTZAN ou Brazilian music",
+                  "Compare: raw waveforms vs spectrograms",
+                  "Real-time classification",
+                  "Attention maps visualization"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "57-64",
+            "title": "Advanced Deep Learning",
+            "items": [
+              {
+                "id": "P4-014",
+                "type": "course",
+                "title": "Part 2: Deep Learning from the Foundations",
+                "provider": "Fast.ai",
+                "url": "https://course.fast.ai/Lessons/part2.html",
+                "estimated_hours": 70,
+                "required": true
+              },
+              {
+                "id": "P4-015",
+                "type": "course",
+                "title": "GANs Specialization",
+                "provider": "Coursera (audit)",
+                "url": "https://www.coursera.org/specializations/generative-adversarial-networks-gans",
+                "estimated_hours": 40,
+                "required": false
+              },
+              {
+                "id": "P4-016",
+                "type": "reading",
+                "title": "PyTorch Lightning Tutorial",
+                "provider": "PyTorch Lightning",
+                "url": "https://pytorch-lightning.readthedocs.io/",
+                "estimated_hours": 15,
+                "required": true
+              },
+              {
+                "id": "P4-017",
+                "type": "course",
+                "title": "Weights & Biases Course",
+                "provider": "W&B",
+                "url": "https://www.wandb.courses/",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P4-018",
+                "type": "learning",
+                "title": "Advanced Architectures: DenseNet, Attention, Transformers basics",
+                "category": "advanced_dl",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P4-019",
+                "type": "learning",
+                "title": "GANs, VAE, U-Net, Object detection (YOLO, Faster R-CNN)",
+                "category": "advanced_dl",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P4-020",
+                "type": "learning",
+                "title": "Transfer learning, fine-tuning, mixed precision training",
+                "category": "techniques",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P4-021",
+                "type": "learning",
+                "title": "Learning rate scheduling, callbacks, early stopping",
+                "category": "techniques",
+                "estimated_hours": 8
+              },
+              {
+                "id": "P4-022",
+                "type": "learning",
+                "title": "Tools: PyTorch Lightning, W&B, TensorBoard, ONNX",
+                "category": "tools",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P4-023",
+                "type": "project",
+                "title": "Face Mask Detector",
+                "description": "Object detection em tempo real com YOLOv8, webcam detection, edge optimization",
+                "tech_stack": ["PyTorch", "Ultralytics (YOLOv8)", "OpenCV"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "Train YOLOv8 ou Faster R-CNN",
+                  "Real-time webcam detection",
+                  "Model quantization",
+                  "Streamlit app",
+                  "Performance benchmarks"
+                ]
+              },
+              {
+                "id": "P4-024",
+                "type": "project",
+                "title": "Text-to-Image GAN (Simple)",
+                "description": "Gerar imagens simples de texto, conditional GAN, progressive training",
+                "tech_stack": ["PyTorch", "torchvision"],
+                "estimated_hours": 90,
+                "required": true,
+                "deliverables": [
+                  "Conditional GAN implementado",
+                  "Evaluation metrics (FID, IS)",
+                  "Interactive demo",
+                  "Foco: entender GANs profundamente"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 5,
+        "name": "NLP & Large Language Models",
+        "duration_months": 5,
+        "total_hours": 630,
+        "weeks": [
+          {
+            "week": "65-76",
+            "title": "NLP Fundamentals to Transformers",
+            "items": [
+              {
+                "id": "P5-001",
+                "type": "course",
+                "title": "NLP Specialization",
+                "provider": "DeepLearning.AI (Coursera)",
+                "url": "https://www.coursera.org/specializations/natural-language-processing",
+                "estimated_hours": 100,
+                "required": true
+              },
+              {
+                "id": "P5-002",
+                "type": "course",
+                "title": "Hugging Face Course",
+                "provider": "Hugging Face",
+                "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+                "estimated_hours": 50,
+                "required": true
+              },
+              {
+                "id": "P5-003",
+                "type": "video",
+                "title": "CS224N - NLP with Deep Learning",
+                "provider": "Stanford (YouTube)",
+                "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ",
+                "estimated_hours": 40,
+                "required": true
+              },
+              {
+                "id": "P5-004",
+                "type": "course",
+                "title": "Fast.ai - NLP Course",
+                "provider": "Fast.ai",
+                "url": "https://www.fast.ai/posts/2019-07-08-fastai-nlp.html",
+                "estimated_hours": 30,
+                "required": false
+              },
+              {
+                "id": "P5-005",
+                "type": "video",
+                "title": "Transformers from Scratch",
+                "provider": "Andrej Karpathy (YouTube)",
+                "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+                "estimated_hours": 2,
+                "required": true
+              },
+              {
+                "id": "P5-006",
+                "type": "learning",
+                "title": "NLP Basics: Tokenization, preprocessing, embeddings",
+                "category": "nlp_fundamentals",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P5-007",
+                "type": "learning",
+                "title": "Sequence models: RNN, LSTM, GRU, attention mechanism",
+                "category": "nlp_fundamentals",
+                "estimated_hours": 18
+              },
+              {
+                "id": "P5-008",
+                "type": "learning",
+                "title": "Transformer architecture: self-attention, multi-head attention",
+                "category": "transformers",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P5-009",
+                "type": "learning",
+                "title": "BERT, GPT, T5 architectures",
+                "category": "transformers",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P5-010",
+                "type": "learning",
+                "title": "Hugging Face: Transformers, Tokenizers, Datasets, Pipeline API",
+                "category": "huggingface",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P5-011",
+                "type": "learning",
+                "title": "Fine-tuning, Trainer API, PEFT (LoRA, QLoRA)",
+                "category": "huggingface",
+                "estimated_hours": 18
+              },
+              {
+                "id": "P5-012",
+                "type": "project",
+                "title": "Sentiment Analyzer - Portuguese Reviews",
+                "description": "Análise de sentimento e-commerce BR, fine-tune BERTimbau, aspect-based sentiment",
+                "tech_stack": ["Transformers", "PyTorch", "FastAPI", "Docker"],
+                "estimated_hours": 90,
+                "required": true,
+                "deliverables": [
+                  "Dataset próprio (10k+ reviews)",
+                  "Fine-tune BERTimbau",
+                  "Multi-class classification",
+                  "API REST + Docker",
+                  "Frontend demo (Streamlit)",
+                  "Explain predictions (LIME/SHAP)"
+                ]
+              },
+              {
+                "id": "P5-013",
+                "type": "project",
+                "title": "Named Entity Recognition (NER) - Brazilian Legal Docs",
+                "description": "Extrair entidades de documentos jurídicos, fine-tune BERTimbau para NER",
+                "tech_stack": ["Transformers", "SpaCy", "PyTorch", "pdfplumber"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "Dataset LeNER-Br ou custom",
+                  "Fine-tune para NER",
+                  "SpaCy pipeline custom",
+                  "Handle scanned PDFs (OCR + NER)",
+                  "Entity linking básico"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "77-88",
+            "title": "Large Language Models & Applications",
+            "items": [
+              {
+                "id": "P5-014",
+                "type": "video",
+                "title": "LLM Bootcamp",
+                "provider": "Full Stack Deep Learning (YouTube)",
+                "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+                "estimated_hours": 8,
+                "required": true
+              },
+              {
+                "id": "P5-015",
+                "type": "course",
+                "title": "ChatGPT Prompt Engineering",
+                "provider": "DeepLearning.AI",
+                "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+                "estimated_hours": 1,
+                "required": true
+              },
+              {
+                "id": "P5-016",
+                "type": "course",
+                "title": "Building Systems with the ChatGPT API",
+                "provider": "DeepLearning.AI",
+                "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
+                "estimated_hours": 1,
+                "required": true
+              },
+              {
+                "id": "P5-017",
+                "type": "course",
+                "title": "LangChain & Vector Databases",
+                "provider": "DeepLearning.AI",
+                "url": "https://www.deeplearning.ai/short-courses/",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P5-018",
+                "type": "video",
+                "title": "Let's build GPT",
+                "provider": "Andrej Karpathy (YouTube)",
+                "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+                "estimated_hours": 2,
+                "required": true
+              },
+              {
+                "id": "P5-019",
+                "type": "reading",
+                "title": "Llama recipes",
+                "provider": "Meta",
+                "url": "https://github.com/facebookresearch/llama-recipes",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P5-020",
+                "type": "learning",
+                "title": "LLM Fundamentals: GPT architecture, training dynamics",
+                "category": "llm_basics",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P5-021",
+                "type": "learning",
+                "title": "Prompt engineering, chain-of-thought, few-shot learning",
+                "category": "llm_basics",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P5-022",
+                "type": "learning",
+                "title": "Fine-tuning: Full, LoRA, QLoRA, instruction tuning",
+                "category": "llm_finetuning",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P5-023",
+                "type": "learning",
+                "title": "RLHF basics, DPO, quantization (GPTQ, AWQ, GGUF)",
+                "category": "llm_finetuning",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P5-024",
+                "type": "learning",
+                "title": "Production LLM Apps: OpenAI API, LangChain, LlamaIndex",
+                "category": "llm_production",
+                "estimated_hours": 18
+              },
+              {
+                "id": "P5-025",
+                "type": "learning",
+                "title": "Vector databases, embeddings, RAG architecture",
+                "category": "llm_production",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P5-026",
+                "type": "learning",
+                "title": "Function calling, agent frameworks",
+                "category": "llm_production",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P5-027",
+                "type": "learning",
+                "title": "Evaluation: perplexity, BLEU, ROUGE, LLM-as-judge",
+                "category": "llm_evaluation",
+                "estimated_hours": 10
+              },
+              {
+                "id": "P5-028",
+                "type": "project",
+                "title": "Portuguese Q&A Bot with RAG",
+                "description": "Chatbot para responder sobre documentos BR, RAG architecture, vector database",
+                "tech_stack": ["LangChain", "ChromaDB", "OpenAI API", "Sentence-Transformers"],
+                "estimated_hours": 100,
+                "required": true,
+                "deliverables": [
+                  "RAG architecture completa",
+                  "Document ingestion (PDF, DOCX, web)",
+                  "Vector store (ChromaDB/Pinecone)",
+                  "Generation (GPT-4 ou Llama-3-70B)",
+                  "Web interface (Gradio/Streamlit)",
+                  "Hybrid search + re-ranking",
+                  "Citation tracking"
+                ]
+              },
+              {
+                "id": "P5-029",
+                "type": "project",
+                "title": "Fine-tune Llama 3 for Code Generation",
+                "description": "Modelo especializado em Python para DS/ML, fine-tune com LoRA/QLoRA",
+                "tech_stack": ["Transformers", "PEFT", "bitsandbytes", "PyTorch"],
+                "estimated_hours": 120,
+                "required": true,
+                "deliverables": [
+                  "Dataset: GitHub Python repos (ML focused)",
+                  "Fine-tune com QLoRA (4-bit)",
+                  "Instruction format",
+                  "Evaluate on HumanEval-like benchmark",
+                  "Quantize para GGUF",
+                  "Deploy local (Ollama) ou cloud",
+                  "API REST"
+                ]
+              },
+              {
+                "id": "P5-030",
+                "type": "project",
+                "title": "Multi-Agent LLM System",
+                "description": "Sistema com múltiplos agentes especializados (Research assistant)",
+                "tech_stack": ["LangChain/AutoGen", "GPT-4", "custom tools"],
+                "estimated_hours": 100,
+                "required": true,
+                "deliverables": [
+                  "Orchestrator + Specialized Agents",
+                  "Tool use (web search, Python REPL)",
+                  "Memory across agents",
+                  "Web interface",
+                  "Compare frameworks (LangChain vs AutoGen)"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 6,
+        "name": "MLOps & Production",
+        "duration_months": 4,
+        "total_hours": 504,
+        "weeks": [
+          {
+            "week": "89-100",
+            "title": "MLOps Fundamentals",
+            "items": [
+              {
+                "id": "P6-001",
+                "type": "course",
+                "title": "Machine Learning Engineering for Production (MLOps)",
+                "provider": "DeepLearning.AI (Coursera)",
+                "url": "https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops",
+                "estimated_hours": 100,
+                "required": true
+              },
+              {
+                "id": "P6-002",
+                "type": "video",
+                "title": "Full Stack Deep Learning - Course",
+                "provider": "Full Stack Deep Learning (YouTube)",
+                "url": "https://fullstackdeeplearning.com/course/",
+                "estimated_hours": 20,
+                "required": true
+              },
+              {
+                "id": "P6-003",
+                "type": "reading",
+                "title": "Made With ML - MLOps Course",
+                "provider": "Made With ML",
+                "url": "https://madewithml.com/",
+                "estimated_hours": 30,
+                "required": true
+              },
+              {
+                "id": "P6-004",
+                "type": "course",
+                "title": "MLOps Zoomcamp",
+                "provider": "DataTalks.Club",
+                "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+                "estimated_hours": 50,
+                "required": true
+              },
+              {
+                "id": "P6-005",
+                "type": "course",
+                "title": "Effective MLOps",
+                "provider": "Weights & Biases",
+                "url": "https://www.wandb.courses/courses/effective-mlops",
+                "estimated_hours": 10,
+                "required": true
+              },
+              {
+                "id": "P6-006",
+                "type": "learning",
+                "title": "ML Lifecycle: Experiment tracking, model versioning, data versioning",
+                "category": "mlops_basics",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P6-007",
+                "type": "learning",
+                "title": "Feature stores (Feast), model registry, model serving",
+                "category": "mlops_basics",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P6-008",
+                "type": "learning",
+                "title": "A/B testing ML models, monitoring, retraining pipelines",
+                "category": "mlops_basics",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P6-009",
+                "type": "learning",
+                "title": "Infrastructure: Docker, Kubernetes basics, CI/CD (GitHub Actions)",
+                "category": "infrastructure",
+                "estimated_hours": 20
+              },
+              {
+                "id": "P6-010",
+                "type": "learning",
+                "title": "Terraform basics, Infrastructure as Code",
+                "category": "infrastructure",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P6-011",
+                "type": "learning",
+                "title": "Cloud: AWS SageMaker, GCP Vertex AI, Azure ML overview",
+                "category": "cloud_platforms",
+                "estimated_hours": 25
+              },
+              {
+                "id": "P6-012",
+                "type": "learning",
+                "title": "Model optimization: quantization, pruning, serverless ML",
+                "category": "cloud_platforms",
+                "estimated_hours": 15
+              },
+              {
+                "id": "P6-013",
+                "type": "learning",
+                "title": "Monitoring: Model drift, data drift, Prometheus, Grafana",
+                "category": "monitoring",
+                "estimated_hours": 18
+              },
+              {
+                "id": "P6-014",
+                "type": "learning",
+                "title": "Best Practices: Model cards, reproducibility, testing, security",
+                "category": "best_practices",
+                "estimated_hours": 12
+              },
+              {
+                "id": "P6-015",
+                "type": "project",
+                "title": "End-to-End ML Platform",
+                "description": "Sistema completo de ML em produção (price prediction service) com full ML lifecycle",
+                "tech_stack": ["MLflow", "W&B", "DVC", "Airflow", "FastAPI", "Docker", "K8s", "AWS", "Prometheus", "Grafana"],
+                "estimated_hours": 150,
+                "required": true,
+                "deliverables": [
+                  "Data Pipeline (Airflow, DVC, Great Expectations)",
+                  "Training Pipeline (W&B, MLflow, automated retraining)",
+                  "Serving (FastAPI, Docker, K8s, auto-scaling)",
+                  "Monitoring (Prometheus + Grafana, drift detection)",
+                  "CI/CD (GitHub Actions, staging → production)",
+                  "PROJETO MAIS IMPORTANTE DO PORTFOLIO"
+                ]
+              },
+              {
+                "id": "P6-016",
+                "type": "project",
+                "title": "Real-time ML Inference System",
+                "description": "Low-latency prediction service (fraud detection), <50ms p99, 1000+ req/s",
+                "tech_stack": ["Kafka", "Redis", "ONNX", "FastAPI", "Docker", "K8s"],
+                "estimated_hours": 100,
+                "required": true,
+                "deliverables": [
+                  "Streaming data (Kafka)",
+                  "Feature computation real-time",
+                  "Model serving (ONNX Runtime)",
+                  "Redis caching",
+                  "Load testing & optimization",
+                  "Performance benchmarks (latency, throughput)"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "101-104",
+            "title": "Advanced Production Patterns",
+            "items": [
+              {
+                "id": "P6-017",
+                "type": "reading",
+                "title": "Designing Machine Learning Systems",
+                "provider": "Chip Huyen (book + videos)",
+                "url": "https://github.com/chiphuyen/machine-learning-systems-design",
+                "estimated_hours": 30,
+                "required": true
+              },
+              {
+                "id": "P6-018",
+                "type": "video",
+                "title": "ML System Design Interview",
+                "provider": "ByteByteGo (YouTube)",
+                "url": "https://www.youtube.com/results?search_query=ml+system+design+bytebyteego",
+                "estimated_hours": 10,
+                "required": false
+              },
+              {
+                "id": "P6-019",
+                "type": "reading",
+                "title": "Distributed Training - PyTorch Tutorial",
+                "provider": "PyTorch",
+                "url": "https://pytorch.org/tutorials/beginner/dist_overview.html",
+                "estimated_hours": 15,
+                "required": false
+              },
+              {
+                "id": "P6-020",
+                "type": "project",
+                "title": "Model Monitoring Dashboard",
+                "description": "Sistema completo de observabilidade ML com drift detection, alerting",
+                "tech_stack": ["Evidently AI", "Prometheus", "Grafana", "Python"],
+                "estimated_hours": 80,
+                "required": true,
+                "deliverables": [
+                  "Monitor múltiplos modelos",
+                  "Data drift detection (KS test, PSI)",
+                  "Model performance tracking",
+                  "Automated anomaly detection",
+                  "Alerting system",
+                  "Demo: 3 models with monitoring"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phase": 7,
+        "name": "Especialização Avançada",
+        "duration_months": 5,
+        "total_hours": 630,
+        "weeks": [
+          {
+            "week": "105-120",
+            "title": "LLM Applications & RAG Systems (Especialização Recomendada)",
+            "items": [
+              {
+                "id": "P7-001",
+                "type": "reading",
+                "title": "Building RAG Applications",
+                "provider": "LangChain tutorials",
+                "url": "https://www.langchain.com/",
+                "estimated_hours": 20,
+                "required": true
+              },
+              {
+                "id": "P7-002",
+                "type": "course",
+                "title": "Advanced RAG Techniques",
+                "provider": "DeepLearning.AI",
+                "url": "https://www.deeplearning.ai/short-courses/",
+                "estimated_hours": 3,
+                "required": true
+              },
+              {
+                "id": "P7-003",
+                "type": "course",
+                "title": "LLM Agents - courses online",
+                "provider": "Various",
+                "url": "https://www.deeplearning.ai/short-courses/",
+                "estimated_hours": 5,
+                "required": true
+              },
+              {
+                "id": "P7-004",
+                "type": "project",
+                "title": "Enterprise RAG System",
+                "description": "Sistema RAG production-ready multi-tenant, advanced retrieval, enterprise features",
+                "tech_stack": ["LangChain/LlamaIndex", "Pinecone/Weaviate", "FastAPI", "PostgreSQL", "Redis", "Celery", "Docker", "K8s"],
+                "estimated_hours": 180,
+                "required": true,
+                "deliverables": [
+                  "Multi-tenant architecture",
+                  "Document ingestion pipeline (PDF, DOCX, Excel, OCR)",
+                  "Advanced Retrieval (hybrid search, re-ranking, HyDE)",
+                  "Multiple LLM support (GPT-4, Claude, Llama)",
+                  "Enterprise Features (OAuth, access control, audit logs)",
+                  "Optimization (caching, async, cost optimization)",
+                  "Métricas: retrieval accuracy, latency, cost per query"
+                ]
+              },
+              {
+                "id": "P7-005",
+                "type": "project",
+                "title": "Multi-Modal LLM Application",
+                "description": "App que processa text + images + audio (content moderation ou educational assistant)",
+                "tech_stack": ["GPT-4V", "Whisper", "CLIP", "LangChain"],
+                "estimated_hours": 120,
+                "required": true,
+                "deliverables": [
+                  "Upload images → descrição → Q&A",
+                  "Audio → transcript → summarization",
+                  "Document + images → comprehensive analysis",
+                  "Multi-modal embeddings",
+                  "Cross-modal retrieval"
+                ]
+              }
+            ]
+          },
+          {
+            "week": "121-130",
+            "title": "Capstone Project + Portfolio Polish",
+            "items": [
+              {
+                "id": "P7-006",
+                "type": "project",
+                "title": "CAPSTONE - Original ML Product",
+                "description": "Projeto original end-to-end que resolve problema real brasileiro",
+                "tech_stack": ["Depends on chosen problem"],
+                "estimated_hours": 200,
+                "required": true,
+                "deliverables": [
+                  "Identifica problema real (preferencialmente brasileiro)",
+                  "Coleta dados próprios ou usa dados públicos criativamente",
+                  "Implementa solução ML completa",
+                  "Deploy production-grade",
+                  "Documentação extensiva",
+                  "Métricas de impacto",
+                  "Video demo",
+                  "Temas sugeridos: AgriTech, HealthTech, EduTech, FinTech, ClimaTech, LegalTech"
+                ]
+              },
+              {
+                "id": "P7-007",
+                "type": "learning",
+                "title": "Portfolio Polish: GitHub Profile otimizado",
+                "category": "portfolio",
+                "estimated_hours": 20,
+                "deliverables": [
+                  "README atraente com stats",
+                  "6 pinned repositories (melhores projetos)",
+                  "Cada repo com README detalhado, badges, screenshots, demo link"
+                ]
+              },
+              {
+                "id": "P7-008",
+                "type": "learning",
+                "title": "Blog Posts / Articles: 3-5 artigos técnicos",
+                "category": "portfolio",
+                "estimated_hours": 30,
+                "deliverables": [
+                  "Deep dive em projetos principais",
+                  "Tutoriais de técnicas específicas",
+                  "Publicar no Medium/Dev.to e LinkedIn"
+                ]
+              },
+              {
+                "id": "P7-009",
+                "type": "learning",
+                "title": "Resume / Portfolio Website",
+                "category": "portfolio",
+                "estimated_hours": 25,
+                "deliverables": [
+                  "Site pessoal com portfolio (GitHub Pages)",
+                  "Seções: About, Projects, Skills, Blog, Contact",
+                  "Resume em PDF (1 página, foco em resultados)"
+                ]
+              },
+              {
+                "id": "P7-010",
+                "type": "learning",
+                "title": "Social Proof",
+                "category": "portfolio",
+                "estimated_hours": 30,
+                "deliverables": [
+                  "Kaggle: Competitions Master",
+                  "HuggingFace: models publicados",
+                  "PyPI: package(s) publicado(s)",
+                  "StackOverflow: contribuições",
+                  "GitHub: contribuições open-source",
+                  "LinkedIn: posts técnicos regulares"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "frequency": "quarterly",
+        "tasks": [
+          "Auto-avaliação de skills",
+          "Review de projetos completados",
+          "Aplicar para 10-20 vagas (feedback)",
+          "Atualizar resume e LinkedIn",
+          "Identificar gaps de conhecimento",
+          "Ajustar plano se necessário"
+        ]
+      }
+    ],
+    "metrics_to_track": {
+      "quantitative": [
+        "Horas estudadas (meta: 6h/dia)",
+        "Projetos completados",
+        "Cursos finalizados",
+        "Kaggle ranking",
+        "GitHub stars/forks",
+        "Artigos publicados",
+        "Aplicações enviadas",
+        "Entrevistas conseguidas"
+      ],
+      "qualitative": [
+        "Confiança técnica (1-10)",
+        "Habilidade de explicar conceitos",
+        "Velocidade de implementação",
+        "Autonomia em resolver problemas"
+      ]
+    },
+    "resources": {
+      "communities": [
+        "Reddit: r/MachineLearning, r/LearnMachineLearning",
+        "Discord: Hugging Face, Fast.ai, MLOps Community",
+        "Slack: MLOps Community, Data Talks Club",
+        "Kaggle: Forums e discussions",
+        "LinkedIn: seguir researchers e postar conteúdo",
+        "Twitter/X: ML Twitter",
+        "Meetups: grupos locais (Coimbra/Porto)"
+      ],
+      "newsletters": [
+        "The Batch - DeepLearning.AI",
+        "Import AI - Jack Clark",
+        "Papers with Code",
+        "Hugging Face Newsletter",
+        "MLOps Community Newsletter"
+      ],
+      "papers_to_read": [
+        "Attention Is All You Need (Transformer)",
+        "BERT, GPT-2, GPT-3 papers",
+        "ResNet, EfficientNet papers",
+        "Llama 3 paper",
+        "RAG papers (Lewis et al.)",
+        "LoRA, QLoRA papers"
+      ]
+    },
+    "application_strategy": {
+      "month_6": {
+        "target": "Júnior remote (Brasil)",
+        "expectation": "$3k-5k/mês BRL",
+        "companies": ["Startups brasileiras", "Empresas remotas LATAM", "Contract/freelance (Upwork, Toptal)"]
+      },
+      "month_12": {
+        "target": "Júnior/mid internacional",
+        "expectation": "$60k-90k/ano USD",
+        "companies": ["GitLab, Zapier, Automattic", "Scale AI, Hugging Face", "Médias empresas US remote"]
+      },
+      "month_18": {
+        "target": "Mid-level",
+        "expectation": "$90k-120k/ano USD",
+        "companies": ["Remote-friendly companies"]
+      },
+      "month_24_30": {
+        "target": "Mid/senior",
+        "expectation": "$120k-180k/ano USD",
+        "companies": ["FAANG, startups bem-fundadas"]
+      },
+      "year_3_plus": {
+        "target": "Senior positions",
+        "expectation": "$180k-250k+/ano USD",
+        "companies": ["FAANG (Meta, Google, Amazon ML)", "OpenAI, Anthropic, Cohere", "Databricks, Snowflake", "Spotify, Netflix, Uber (ML teams)"]
+      }
+    },
+    "important_notes": {
+      "timeline_flexibility": "30 meses é possível com 6h/dia consistente, mas 36-48 meses também está bem. Consistência > velocidade",
+      "optional_investments": {
+        "gpu_cloud": "$50-100/mês (Colab Pro, Lambda Labs)",
+        "books": "$100-200 total",
+        "certifications": "$0 (audit) ou $50/curso (certificado)",
+        "domain_hosting": "$20/ano",
+        "total": "$500-1000 em 30 meses",
+        "roi": "Astronômico (salário ML)"
+      },
+      "mental_health": [
+        "1 dia off por semana (zero estudo)",
+        "Exercício regular (3x/semana mínimo)",
+        "Sono adequado (7-8h)",
+        "Social life (não isolar)",
+        "Celebrar milestones",
+        "Pedir ajuda quando stuck",
+        "Considerar therapy se necessário"
+      ]
+    }
+  }
+}

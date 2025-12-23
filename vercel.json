@@ -1,0 +1,1 @@
+{\n  "buildCommand": "pnpm build",\n  "devCommand": "pnpm dev",\n  "installCommand": "pnpm install",\n  "framework": "vite",\n  "outputDirectory": "dist"\n}\n
